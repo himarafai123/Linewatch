@@ -1,4 +1,5 @@
 # Linewatch
+[Live Interactive Demo](https://himarafai123.github.io/Linewatch/)
 
 Linewatch is a self-hosted uptime monitor and incident workspace for a small engineering team. A deployment can succeed while a checkout endpoint starts failing. Linewatch checks the endpoint independently, records when the failures began, and gives the team a shared timeline for investigation. Customers can follow a separate status page without seeing private notes or service URLs.
 
